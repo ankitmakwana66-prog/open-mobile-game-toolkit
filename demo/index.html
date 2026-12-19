@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An example tap-target game from Open Mobile Game Toolkit.">
+  <title>Orbit Tap | Toolkit demo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">OPEN MOBILE GAME TOOLKIT</p>
+      <h1>Orbit Tap</h1>
+      <p>Catch the glowing target as many times as you can in 20 seconds.</p>
+    </header>
+    <section class="stats" aria-label="Game statistics">
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Time</span><strong id="time">20s</strong></div>
+      <div><span>Best</span><strong id="best">0</strong></div>
+    </section>
+    <p id="status" role="status">Ready when you are.</p>
+    <section id="grid" aria-label="Game board"></section>
+    <div class="controls"><button id="start">Start game</button><button id="pause" disabled>Pause</button></div>
+    <p class="hint">Touch or click targets. Keyboard: keys 1–9, or Tab and Enter. The game pauses when your tab is hidden.</p>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "open-mobile-game-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small dependency-free JavaScript utilities and a playable browser game for beginners.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test", "start": "node server.mjs" },
+  "engines": { "node": ">=20" }
+}
